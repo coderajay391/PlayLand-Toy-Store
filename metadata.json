@@ -1,0 +1,7 @@
+{
+  "name": "PlayLand Toy Store",
+  "description": "A fully responsive, modern, colorful kids toys e-commerce website built with HTML5, CSS3, and Vanilla JavaScript with Bento Grid theme.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+

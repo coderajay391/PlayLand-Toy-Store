@@ -1,0 +1,652 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PlayLand 🧸 - Magical Kids Toy Store</title>
+    <meta name="description" content="Discover fun, safe, and educational toys for kids of all ages at PlayLand Toy Store." />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="stylesheet" href="/css/responsive.css" />
+  </head>
+  <body>
+    <!-- Top Announcement Bar -->
+    <div class="announcement-bar">
+      <p>🎉 Free Shipping on Orders Over $50! Use Code: <span class="highlight">PLAYLAND50</span> 🎈</p>
+    </div>
+
+    <!-- Sticky Header -->
+    <header class="site-header" id="siteHeader">
+      <div class="header-container">
+        <div class="logo-area">
+          <a href="#" class="logo">
+            <i class="fa-solid fa-gamepad logo-icon"></i>
+            <span>Play<span class="logo-highlight">Land</span> 🧸</span>
+          </a>
+        </div>
+
+        <!-- Desktop Navigation -->
+        <nav class="desktop-nav">
+          <ul>
+            <li><a href="#hero" class="nav-link active">Home</a></li>
+            <li><a href="#shop" class="nav-link">Shop</a></li>
+            <li><a href="#categories" class="nav-link">Categories</a></li>
+            <li><a href="#deals" class="nav-link">Deals 🔥</a></li>
+            <li><a href="#new-arrivals" class="nav-link">New Arrivals</a></li>
+            <li><a href="#why-choose-us" class="nav-link">About</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <!-- Header Actions -->
+        <div class="header-actions">
+          <div class="search-box-header">
+            <input type="text" id="headerSearchInput" placeholder="Search magical toys..." aria-label="Search toys">
+            <button id="headerSearchBtn" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+          </div>
+          
+          <button class="action-icon-btn" id="wishlistToggleBtn" aria-label="Wishlist" title="Wishlist">
+            <i class="fa-solid fa-heart"></i>
+            <span class="badge" id="wishlistBadge">0</span>
+          </button>
+
+          <button class="action-icon-btn" id="cartToggleBtn" aria-label="Shopping Cart" title="Cart">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span class="badge" id="cartBadge">0</span>
+          </button>
+
+          <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div class="mobile-nav-drawer" id="mobileNavDrawer">
+        <div class="mobile-drawer-header">
+          <span class="mobile-logo">Play<span class="logo-highlight">Land</span> 🧸</span>
+          <button class="close-drawer-btn" id="closeDrawerBtn"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="mobile-search">
+          <input type="text" id="mobileSearchInput" placeholder="Search magical toys...">
+          <button id="mobileSearchBtn"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+        <ul class="mobile-links">
+          <li><a href="#hero" class="mobile-link">Home</a></li>
+          <li><a href="#shop" class="mobile-link">Shop</a></li>
+          <li><a href="#categories" class="mobile-link">Categories</a></li>
+          <li><a href="#deals" class="mobile-link">Deals 🔥</a></li>
+          <li><a href="#new-arrivals" class="mobile-link">New Arrivals</a></li>
+          <li><a href="#why-choose-us" class="mobile-link">About Us</a></li>
+          <li><a href="#contact" class="mobile-link">Contact</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+      <!-- Hero Section -->
+      <section class="hero-section" id="hero">
+        <div class="hero-container">
+          <div class="hero-content">
+            <span class="hero-badge">🌟 Spark Imagination & Joy</span>
+            <h1>Big Fun Starts Here!</h1>
+            <p>Explore magical toys, educational building blocks, cuddly soft companions, and adventurous games designed for happy kids and smiling parents.</p>
+            <div class="hero-buttons">
+              <a href="#shop" class="btn btn-primary btn-lg">Shop Toys <i class="fa-solid fa-arrow-right"></i></a>
+              <a href="#deals" class="btn btn-secondary btn-lg">Explore Deals 🎁</a>
+            </div>
+            <div class="hero-stats">
+              <div class="stat-item">
+                <strong>100%</strong>
+                <span>Safe & Tested</span>
+              </div>
+              <div class="stat-item">
+                <strong>15k+</strong>
+                <span>Happy Kids</span>
+              </div>
+              <div class="stat-item">
+                <strong>4.9 ⭐</strong>
+                <span>Parent Rating</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero-image-wrapper">
+            <div class="floating-toy toy-1">🧸</div>
+            <div class="floating-toy toy-2">🚀</div>
+            <div class="floating-toy toy-3">🧱</div>
+            <div class="floating-toy toy-4">🎨</div>
+            <div class="hero-banner-card">
+              <img src="https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?auto=format&fit=crop&q=80&w=800" alt="Happy children playing with colourful toys" class="hero-img">
+              <div class="hero-floating-tag">
+                <i class="fa-solid fa-gift"></i>
+                <span>Special Gift Box Available!</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="wave-shape">
+          <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0,32L60,42.7C120,53,240,75,360,80C480,85,600,75,720,58.7C840,43,960,21,1080,21.3C1200,21,1320,43,1380,53.3L1440,64L1440,120L1380,120C1320,120,1200,120,1080,120C960,120,840,120,720,120C600,120,480,120,360,120C240,120,120,120,60,120L0,120Z" fill="#ffffff"></path>
+          </svg>
+        </div>
+      </section>
+
+      <!-- Categories Section -->
+      <section class="categories-section" id="categories">
+        <div class="container">
+          <div class="section-header">
+            <h2>Explore Toy Categories</h2>
+            <p>Find the perfect toy by category for endless hours of fun and learning</p>
+          </div>
+          <div class="categories-grid" id="categoriesGrid">
+            <!-- Dynamically populated or static rich category cards -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Age-Based Shopping Section -->
+      <section class="age-section">
+        <div class="container">
+          <div class="section-header">
+            <h2>Shop By Age Group</h2>
+            <p>Age-appropriate toys designed for every magical milestone</p>
+          </div>
+          <div class="age-pills-container" id="agePillsContainer">
+            <button class="age-pill active" data-age="all">All Ages</button>
+            <button class="age-pill" data-age="0-2">0–2 Years</button>
+            <button class="age-pill" data-age="3-5">3–5 Years</button>
+            <button class="age-pill" data-age="6-8">6–8 Years</button>
+            <button class="age-pill" data-age="9-12">9–12 Years</button>
+            <button class="age-pill" data-age="13+">13+ Years</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Deals Section -->
+      <section class="deals-section" id="deals">
+        <div class="container">
+          <div class="deals-banner">
+            <div class="deals-content">
+              <span class="badge-tag">⚡ Flash Sale</span>
+              <h2>Magical Weekend Toy Deals!</h2>
+              <p>Save up to 40% on top-rated building sets, plushies, and educational games.</p>
+              
+              <!-- Countdown Timer -->
+              <div class="countdown-timer" id="countdownTimer">
+                <div class="time-box">
+                  <span id="days">02</span>
+                  <label>Days</label>
+                </div>
+                <span class="colon">:</span>
+                <div class="time-box">
+                  <span id="hours">14</span>
+                  <label>Hours</label>
+                </div>
+                <span class="colon">:</span>
+                <div class="time-box">
+                  <span id="minutes">45</span>
+                  <label>Mins</label>
+                </div>
+                <span class="colon">:</span>
+                <div class="time-box">
+                  <span id="seconds">30</span>
+                  <label>Secs</label>
+                </div>
+              </div>
+
+              <button class="btn btn-primary" id="shopDealsBtn">Shop All Deals 🔥</button>
+            </div>
+            <div class="deals-image">
+              <img src="https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&q=80&w=600" alt="Toy Deals">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Shop / Products Section -->
+      <section class="shop-section" id="shop">
+        <div class="container">
+          <div class="shop-header-row">
+            <div class="section-title-area">
+              <h2>Magical Toy Catalog</h2>
+              <p id="productCountText">Showing all toys</p>
+            </div>
+            
+            <!-- Sorting & Filter Controls -->
+            <div class="shop-controls">
+              <div class="filter-dropdown-wrapper">
+                <select id="categorySelectFilter" aria-label="Filter by Category">
+                  <option value="all">All Categories</option>
+                  <option value="Soft Toys">Soft Toys 🧸</option>
+                  <option value="Vehicles">Vehicles 🚗</option>
+                  <option value="Puzzles">Puzzles 🧩</option>
+                  <option value="Building Blocks">Building Blocks 🧱</option>
+                  <option value="Arts & Crafts">Arts & Crafts 🎨</option>
+                  <option value="Educational">Educational Toys 🤖</option>
+                  <option value="Games">Games 🎮</option>
+                  <option value="Dolls">Dolls & Accessories 👧</option>
+                </select>
+              </div>
+
+              <div class="sort-dropdown-wrapper">
+                <select id="sortSelect" aria-label="Sort products">
+                  <option value="featured">Sort by: Featured</option>
+                  <option value="price-low">Price: Low to High</option>
+                  <option value="price-high">Price: High to Low</option>
+                  <option value="rating">Top Rated ⭐</option>
+                  <option value="newest">Newest Arrivals</option>
+                  <option value="discount">Biggest Discount</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <!-- Advanced Filters Bar -->
+          <div class="advanced-filters-bar">
+            <div class="filter-group">
+              <label for="priceRange">Max Price: $<span id="priceVal">100</span></label>
+              <input type="range" id="priceRange" min="10" max="150" value="150" step="5">
+            </div>
+            <div class="filter-group checkbox-group">
+              <label>
+                <input type="checkbox" id="inStockCheckbox"> In Stock Only
+              </label>
+              <label>
+                <input type="checkbox" id="onSaleCheckbox"> On Sale Only
+              </label>
+            </div>
+            <button class="btn btn-outline btn-sm" id="resetFiltersBtn">Reset Filters</button>
+          </div>
+
+          <!-- Product Grid -->
+          <div class="product-grid" id="productGrid">
+            <!-- Dynamically populated products -->
+          </div>
+
+          <!-- No Products State -->
+          <div class="no-products-state hidden" id="noProductsState">
+            <i class="fa-solid fa-face-sad-tear"></i>
+            <h3>No magical toys found!</h3>
+            <p>Try adjusting your search or filters to find what you're looking for.</p>
+            <button class="btn btn-primary" id="clearSearchFiltersBtn">Clear Filters</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- New Arrivals Section -->
+      <section class="new-arrivals-section" id="new-arrivals">
+        <div class="container">
+          <div class="section-header">
+            <h2>✨ New Arrivals</h2>
+            <p>Be the first to check out our newest, most exciting toy arrivals!</p>
+          </div>
+          <div class="product-slider-row" id="newArrivalsGrid">
+            <!-- Dynamically populated new arrivals -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Why Choose Us Section -->
+      <section class="why-choose-us" id="why-choose-us">
+        <div class="container">
+          <div class="section-header">
+            <h2>Why Parents & Kids Love PlayLand</h2>
+            <p>We make playtime safe, joyful, and unforgettable</p>
+          </div>
+          <div class="features-grid">
+            <div class="feature-card">
+              <div class="feature-icon"><i class="fa-solid fa-shield-heart"></i></div>
+              <h3>Safe & Quality Tested</h3>
+              <p>All toys meet strict international safety standards and use non-toxic materials.</p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon"><i class="fa-solid fa-truck-fast"></i></div>
+              <h3>Fast & Free Delivery</h3>
+              <p>Quick doorstep shipping on orders over $50 with eco-friendly packaging.</p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon"><i class="fa-solid fa-rotate-left"></i></div>
+              <h3>Easy 30-Day Returns</h3>
+              <p>Hassle-free returns and exchanges if your little one wants a different toy.</p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon"><i class="fa-solid fa-lock"></i></div>
+              <h3>Secure Payments</h3>
+              <p>Encrypted checkouts supporting cards, UPI, and Cash on Delivery.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials Section -->
+      <section class="testimonials-section">
+        <div class="container">
+          <div class="section-header">
+            <h2>What Parents Are Saying</h2>
+            <p>Real stories from happy families who shop with PlayLand</p>
+          </div>
+          <div class="testimonial-slider-container">
+            <div class="testimonial-track" id="testimonialTrack">
+              <!-- Testimonial 1 -->
+              <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p class="review-text">"The magnetic building blocks are a massive hit with my 5-year-old! High quality, sturdy, and kept him busy for hours. Shipping was lightning fast too!"</p>
+                <div class="reviewer-info">
+                  <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=120" alt="Sarah M.">
+                  <div>
+                    <h4>Sarah M.</h4>
+                    <span>Mom of Leo (Age 5)</span>
+                  </div>
+                </div>
+                <div class="toy-purchased-tag">Purchased: Magnetic Building Blocks</div>
+              </div>
+              <!-- Testimonial 2 -->
+              <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p class="review-text">"Cutest teddy bear ever! My daughter takes it everywhere she goes. Super soft, washable, and the customer service was delightful when I had a question."</p>
+                <div class="reviewer-info">
+                  <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=120" alt="David K.">
+                  <div>
+                    <h4>David K.</h4>
+                    <span>Dad of Chloe (Age 3)</span>
+                  </div>
+                </div>
+                <div class="toy-purchased-tag">Purchased: Cute Teddy Bear</div>
+              </div>
+              <!-- Testimonial 3 -->
+              <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p class="review-text">"As a former teacher, I am very picky about educational toys. PlayLand's wooden puzzle sets and flash cards are top tier. Exceptional quality and brilliant design."</p>
+                <div class="reviewer-info">
+                  <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=120" alt="Elena R.">
+                  <div>
+                    <h4>Elena R.</h4>
+                    <span>Teacher & Mom of 2</span>
+                  </div>
+                </div>
+                <div class="toy-purchased-tag">Purchased: Wooden Puzzle Set</div>
+              </div>
+            </div>
+            <div class="testimonial-dots" id="testimonialDots">
+              <span class="dot active" data-index="0"></span>
+              <span class="dot" data-index="1"></span>
+              <span class="dot" data-index="2"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Newsletter Section -->
+      <section class="newsletter-section">
+        <div class="container">
+          <div class="newsletter-box">
+            <div class="newsletter-icon">🎁</div>
+            <h2>Get 10% Off Your First Toy Order!</h2>
+            <p>Subscribe to our newsletter for secret discounts, new arrivals, and fun play ideas delivered to your inbox.</p>
+            <form class="newsletter-form" id="newsletterForm">
+              <input type="email" id="newsletterEmail" placeholder="Enter your email address..." required>
+              <button type="submit" class="btn btn-primary">Subscribe Now</button>
+            </form>
+            <div class="newsletter-msg" id="newsletterMsg"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer" id="contact">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <a href="#" class="footer-logo">Play<span class="logo-highlight">Land</span> 🧸</a>
+            <p>Making childhood magical, safe, and full of joyful playtime discoveries since 2020.</p>
+            <div class="social-icons">
+              <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+              <a href="#" aria-label="Youtube"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="#hero">Home</a></li>
+              <li><a href="#shop">Shop All Toys</a></li>
+              <li><a href="#categories">Categories</a></li>
+              <li><a href="#deals">Special Deals</a></li>
+              <li><a href="#new-arrivals">New Arrivals</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3>Customer Service</h3>
+            <ul>
+              <li><a href="#">Track Order</a></li>
+              <li><a href="#">Shipping Policy</a></li>
+              <li><a href="#">Returns & Refunds</a></li>
+              <li><a href="#">Safety Standards</a></li>
+              <li><a href="#">FAQs</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3>Contact Info</h3>
+            <ul class="contact-info-list">
+              <li><i class="fa-solid fa-location-dot"></i> 123 Playland Avenue, Toy City, TC 90210</li>
+              <li><i class="fa-solid fa-phone"></i> +1 (800) 555-TOYS</li>
+              <li><i class="fa-solid fa-envelope"></i> hello@playlandtoys.com</li>
+              <li><i class="fa-solid fa-clock"></i> Mon-Sat: 9:00 AM - 7:00 PM</li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2026 PlayLand Toy Store. All rights reserved. Built with ❤️ for kids & parents.</p>
+          <div class="footer-legal">
+            <a href="#">Privacy Policy</a>
+            <span>|</span>
+            <a href="#">Terms & Conditions</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Shopping Cart Drawer -->
+    <div class="cart-drawer-overlay" id="cartOverlay"></div>
+    <div class="cart-drawer" id="cartDrawer">
+      <div class="cart-drawer-header">
+        <h3><i class="fa-solid fa-bag-shopping"></i> Your Shopping Bag (<span id="cartCountHeader">0</span>)</h3>
+        <button class="close-cart-btn" id="closeCartBtn" aria-label="Close cart"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="cart-items-container" id="cartItemsContainer">
+        <!-- Cart items populated here -->
+      </div>
+      <div class="cart-drawer-footer" id="cartFooterSection">
+        <div class="cart-summary-row">
+          <span>Subtotal:</span>
+          <span id="cartSubtotal">$0.00</span>
+        </div>
+        <div class="cart-summary-row">
+          <span>Discount (Promo):</span>
+          <span id="cartDiscount" class="text-success">-$0.00</span>
+        </div>
+        <div class="cart-summary-row">
+          <span>Shipping:</span>
+          <span id="cartShipping">$5.00</span>
+        </div>
+        <div class="cart-summary-row total-row">
+          <span>Total:</span>
+          <span id="cartTotal">$0.00</span>
+        </div>
+        <div class="promo-code-box">
+          <input type="text" id="promoInput" placeholder="Enter promo code (e.g. PLAYLAND50)">
+          <button id="applyPromoBtn" class="btn btn-outline btn-sm">Apply</button>
+        </div>
+        <div class="cart-action-buttons">
+          <button class="btn btn-outline" id="clearCartBtn">Clear Cart</button>
+          <button class="btn btn-primary" id="checkoutBtn">Proceed to Checkout 🚀</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Wishlist Modal -->
+    <div class="modal-overlay" id="wishlistModalOverlay">
+      <div class="modal-card wishlist-modal">
+        <div class="modal-header">
+          <h3><i class="fa-solid fa-heart text-danger"></i> My Wishlist (<span id="wishlistModalCount">0</span>)</h3>
+          <button class="modal-close-btn" id="closeWishlistModal">&times;</button>
+        </div>
+        <div class="wishlist-modal-body" id="wishlistModalBody">
+          <!-- Wishlist items populated here -->
+        </div>
+      </div>
+    </div>
+
+    <!-- Quick View Modal -->
+    <div class="modal-overlay" id="quickViewModal">
+      <div class="modal-card quick-view-card" id="quickViewContent">
+        <!-- Populated via JS -->
+      </div>
+    </div>
+
+    <!-- Product Details Modal -->
+    <div class="modal-overlay" id="productDetailsModal">
+      <div class="modal-card details-modal-card" id="productDetailsContent">
+        <!-- Populated via JS -->
+      </div>
+    </div>
+
+    <!-- Checkout Modal / Screen -->
+    <div class="modal-overlay" id="checkoutModal">
+      <div class="modal-card checkout-modal-card">
+        <div class="modal-header">
+          <h3><i class="fa-solid fa-lock"></i> Secure Checkout</h3>
+          <button class="modal-close-btn" id="closeCheckoutModal">&times;</button>
+        </div>
+        <div class="checkout-body">
+          <form id="checkoutForm">
+            <div class="checkout-grid">
+              <!-- Customer Info -->
+              <div class="checkout-column">
+                <h4>1. Customer Information</h4>
+                <div class="form-group">
+                  <label for="fullName">Full Name *</label>
+                  <input type="text" id="fullName" required placeholder="John Doe">
+                </div>
+                <div class="form-group">
+                  <label for="email">Email Address *</label>
+                  <input type="email" id="email" required placeholder="john@example.com">
+                </div>
+                <div class="form-group">
+                  <label for="phone">Phone Number *</label>
+                  <input type="tel" id="phone" required placeholder="+1 (555) 123-4567">
+                </div>
+                <div class="form-group">
+                  <label for="address">Street Address *</label>
+                  <input type="text" id="address" required placeholder="123 Toy Street, Apt 4B">
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="city">City *</label>
+                    <input type="text" id="city" required placeholder="Toy City">
+                  </div>
+                  <div class="form-group">
+                    <label for="state">State *</label>
+                    <input type="text" id="state" required placeholder="TC">
+                  </div>
+                  <div class="form-group">
+                    <label for="zip">ZIP / PIN Code *</label>
+                    <input type="text" id="zip" required placeholder="90210">
+                  </div>
+                </div>
+              </div>
+
+              <!-- Payment Method & Summary -->
+              <div class="checkout-column">
+                <h4>2. Payment Method</h4>
+                <div class="payment-options">
+                  <label class="payment-option">
+                    <input type="radio" name="paymentMethod" value="Card" checked>
+                    <span><i class="fa-solid fa-credit-card"></i> Credit / Debit Card</span>
+                  </label>
+                  <label class="payment-option">
+                    <input type="radio" name="paymentMethod" value="UPI">
+                    <span><i class="fa-solid fa-mobile-screen"></i> UPI / Digital Wallet</span>
+                  </label>
+                  <label class="payment-option">
+                    <input type="radio" name="paymentMethod" value="COD">
+                    <span><i class="fa-solid fa-money-bill-wave"></i> Cash on Delivery</span>
+                  </label>
+                </div>
+
+                <div id="cardDetailsContainer" class="card-details-box">
+                  <div class="form-group">
+                    <label>Card Number</label>
+                    <input type="text" placeholder="4111 2222 3333 4444" maxlength="19">
+                  </div>
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label>Expiry Date</label>
+                      <input type="text" placeholder="MM/YY" maxlength="5">
+                    </div>
+                    <div class="form-group">
+                      <label>CVV</label>
+                      <input type="password" placeholder="123" maxlength="4">
+                    </div>
+                  </div>
+                </div>
+
+                <div class="checkout-order-summary">
+                  <h4>Order Summary</h4>
+                  <div id="checkoutSummaryItems">
+                    <!-- Populated via JS -->
+                  </div>
+                  <div class="summary-totals">
+                    <div class="row"><span>Subtotal:</span> <span id="checkoutSubtotal">$0.00</span></div>
+                    <div class="row"><span>Shipping:</span> <span id="checkoutShipping">$5.00</span></div>
+                    <div class="row total"><span>Total Amount:</span> <span id="checkoutTotalAmount">$0.00</span></div>
+                  </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block btn-lg" id="placeOrderBtn">Place Order 🚀</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- Order Confirmation Modal -->
+    <div class="modal-overlay" id="orderSuccessModal">
+      <div class="modal-card success-modal-card">
+        <div class="success-icon-anim">🎉</div>
+        <h2>Order Placed Successfully!</h2>
+        <p class="success-subtitle">Thank you for shopping with PlayLand! Your magical toys are getting ready for shipment.</p>
+        
+        <div class="order-details-box" id="orderDetailsBox">
+          <!-- Populated via JS -->
+        </div>
+
+        <button class="btn btn-primary btn-lg" id="continueShoppingBtn">Continue Shopping 🧸</button>
+      </div>
+    </div>
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTopBtn" aria-label="Back to Top"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <!-- JavaScript Modules -->
+    <script src="/js/utils.js"></script>
+    <script src="/js/products.js"></script>
+    <script src="/js/wishlist.js"></script>
+    <script src="/js/cart.js"></script>
+    <script src="/js/filters.js"></script>
+    <script src="/js/app.js"></script>
+  </body>
+</html>
